@@ -1,0 +1,17 @@
+Item,References,Quantity,Value_or_part,Description,Footprint_or_package,Electrical_or_procurement_requirement,Status,Source
+1,U1,1,LM7812,12 V linear regulator,TO-220,Confirm package pinout and heatsinking for 24 V input,CONFIRM,Schematic PDF
+2,U2,1,NE555,Timer IC,DIP-8,Through-hole NE555 compatible with regulated supply,CONFIRM,Schematic PDF and PCB layout
+3,Q1,1,IRZ44N,Low-side N-channel MOSFET,TO-220,Exact part marking is IRZ44N in schematic; confirm complete orderable part number Vds Id Rds(on) and gate-drive suitability,CONFIRM,Schematic PDF and PCB layout
+4,D1,1,1N5822,Schottky freewheel diode,axial THT,40 V 3 A nominal part; verify repetitive current surge and thermal limits against motor stall current,CONFIRM,Schematic PDF
+5,D2,1,5 mm red LED,Power/status indicator,5 mm THT LED,Select current rating and polarity to match silkscreen,CONFIRM,Schematic PDF and PCB layout
+6,D3 D4,2,1N4148,Small-signal switching diodes,DO-35 axial,Use THT 1N4148 or compatible,CONFIRM,Schematic PDF
+7,R1 R5,2,1 kOhm,Resistors,axial THT,1/4 W or greater unless design review requires more,CONFIRM,Schematic PDF and PCB layout
+8,R2,1,100 Ohm,Gate resistor,axial THT,1/4 W or greater,CONFIRM,Schematic PDF
+9,R3,1,10 Ohm,Timer/regulator-series resistor,axial THT,Value transcribed from schematic; confirm during source review,CONFIRM,Schematic PDF
+10,R4,1,10 kOhm,Gate pull-down resistor,axial THT,1/4 W or greater,CONFIRM,Schematic PDF
+11,R6,1,10 kOhm,Speed-control potentiometer,THT panel/board control,Confirm taper shaft style and mechanical mounting,CONFIRM,Schematic PDF and PCB layout
+12,C1 C4 C5,3,10 nF,Non-polarized capacitors,radial THT,At least 50 V recommended for 24 V system,CONFIRM,Schematic PDF and PCB layout
+13,C2 C3,2,10 uF,Electrolytic capacitors,radial THT,Use voltage rating appropriate to connection; 25 V minimum only if never directly on 24 V rail,CONFIRM,Schematic PDF and PCB layout
+14,C6 C7 C8 C9,4,1000 uF,Bulk electrolytic capacitors,large radial THT,At least 35 V recommended for 24 V rail; verify ripple-current and physical lead spacing,CONFIRM,Schematic PDF and PCB layout
+15,J1,1,CONN_U23.5MM,2-position motor connector,3.5 mm pitch THT inferred,Confirm exact connector series and current rating,CONFIRM,Schematic PDF and PCB layout
+16,PWR-IN,1,24 V input termination,Unreferenced VCC24V/GND connection,pads or external terminal,Select a fused input connector and wire gauge for motor current,ADD_EXTERNALLY,PCB layout and reference images

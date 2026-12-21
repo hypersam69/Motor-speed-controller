@@ -1,0 +1,23 @@
+# Local review/rendering output
+tmp/
+output/
+
+# PCB CAD and fabrication tools may create these locally
+*.bak
+*.bck
+*.lck
+*.tmp
+*.log
+
+# OS and editor state
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Supplied files are preserved as tracked copies under assets/.
+/PCB_PCB_New-Project-69_2026-12-21.pdf
+/Schematic_New-Project-69_2026-12-21.pdf
+/Screenshot 2026-12-21 202004.png
+/Screenshot 2026-12-21 202055.png
+/Screenshot 2026-12-21 203121.png
+/Screenshot 2026-12-21 203128.png
