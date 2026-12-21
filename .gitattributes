@@ -1,0 +1,3 @@
+# Preserve supplied design resources byte-for-byte and keep their diffs binary.
+*.pdf binary
+*.png binary
